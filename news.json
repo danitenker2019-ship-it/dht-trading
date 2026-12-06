@@ -1,66 +1,144 @@
 {
- "updated": "2026-12-06T02:54:58.886Z",
+ "updated": "2026-12-06T11:16:38.617Z",
  "source": "Forex Factory",
  "events": [
   {
-   "d": "2026-11-29",
-   "t": "20:05",
-   "c": "JPY",
-   "n": "BOJ Gov Ueda Speaks"
-  },
-  {
-   "d": "2026-11-30",
+   "d": "2026-12-07",
    "t": "08:30",
+   "c": "EUR",
+   "n": "ECB President-Designate Hernandez de Cos Speaks"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "22:30",
+   "c": "AUD",
+   "n": "Cash Rate"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "22:30",
+   "c": "AUD",
+   "n": "RBA Rate Statement"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "23:30",
+   "c": "AUD",
+   "n": "RBA Press Conference"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "20:00",
+   "c": "NZD",
+   "n": "Official Cash Rate"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "20:00",
+   "c": "NZD",
+   "n": "RBNZ Monetary Policy Statement"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "20:00",
+   "c": "NZD",
+   "n": "RBNZ Rate Statement"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "21:00",
+   "c": "NZD",
+   "n": "RBNZ Press Conference"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "09:45",
    "c": "CAD",
-   "n": "GDP m/m"
+   "n": "BOC Rate Statement"
   },
   {
-   "d": "2026-12-01",
-   "t": "03:15",
-   "c": "AUD",
-   "n": "RBA Gov Bullock Speaks"
+   "d": "2026-12-09",
+   "t": "09:45",
+   "c": "CAD",
+   "n": "Overnight Rate"
   },
   {
-   "d": "2026-12-01",
-   "t": "19:30",
-   "c": "AUD",
-   "n": "GDP q/q"
+   "d": "2026-12-09",
+   "t": "10:30",
+   "c": "CAD",
+   "n": "BOC Press Conference"
   },
   {
-   "d": "2026-12-02",
-   "t": "02:30",
+   "d": "2026-12-09",
+   "t": "14:00",
+   "c": "USD",
+   "n": "Federal Funds Rate"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "14:00",
+   "c": "USD",
+   "n": "FOMC Economic Projections"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "14:00",
+   "c": "USD",
+   "n": "FOMC Statement"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "14:30",
+   "c": "USD",
+   "n": "FOMC Press Conference"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "03:30",
    "c": "CHF",
+   "n": "SNB Monetary Policy Assessment"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "03:30",
+   "c": "CHF",
+   "n": "SNB Policy Rate"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "04:00",
+   "c": "CHF",
+   "n": "SNB Press Conference"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "08:30",
+   "c": "USD",
+   "n": "Core CPI m/m"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "08:30",
+   "c": "USD",
+   "n": "Core CPI y/y"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "08:30",
+   "c": "USD",
    "n": "CPI m/m"
   },
   {
-   "d": "2026-12-04",
-   "t": "08:30",
-   "c": "CAD",
-   "n": "Employment Change"
-  },
-  {
-   "d": "2026-12-04",
-   "t": "08:30",
-   "c": "CAD",
-   "n": "Unemployment Rate"
-  },
-  {
-   "d": "2026-12-04",
+   "d": "2026-12-10",
    "t": "08:30",
    "c": "USD",
-   "n": "Average Hourly Earnings m/m"
+   "n": "CPI y/y"
   },
   {
-   "d": "2026-12-04",
-   "t": "08:30",
-   "c": "USD",
-   "n": "Non-Farm Employment Change"
-  },
-  {
-   "d": "2026-12-04",
-   "t": "08:30",
-   "c": "USD",
-   "n": "Unemployment Rate"
+   "d": "2026-12-11",
+   "t": "02:00",
+   "c": "GBP",
+   "n": "GDP m/m"
   }
  ]
 }
