@@ -1,144 +1,132 @@
 {
- "updated": "2026-12-13T02:09:27.559Z",
+ "updated": "2026-12-13T16:22:32.485Z",
  "source": "Forex Factory",
  "events": [
   {
-   "d": "2026-12-07",
+   "d": "2026-12-14",
    "t": "08:30",
-   "c": "EUR",
-   "n": "ECB President-Designate Hernandez de Cos Speaks"
-  },
-  {
-   "d": "2026-12-07",
-   "t": "22:30",
-   "c": "AUD",
-   "n": "Cash Rate"
-  },
-  {
-   "d": "2026-12-07",
-   "t": "22:30",
-   "c": "AUD",
-   "n": "RBA Rate Statement"
-  },
-  {
-   "d": "2026-12-07",
-   "t": "23:30",
-   "c": "AUD",
-   "n": "RBA Press Conference"
-  },
-  {
-   "d": "2026-12-08",
-   "t": "20:00",
-   "c": "NZD",
-   "n": "Official Cash Rate"
-  },
-  {
-   "d": "2026-12-08",
-   "t": "20:00",
-   "c": "NZD",
-   "n": "RBNZ Monetary Policy Statement"
-  },
-  {
-   "d": "2026-12-08",
-   "t": "20:00",
-   "c": "NZD",
-   "n": "RBNZ Rate Statement"
-  },
-  {
-   "d": "2026-12-08",
-   "t": "21:00",
-   "c": "NZD",
-   "n": "RBNZ Press Conference"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "09:45",
    "c": "CAD",
-   "n": "BOC Rate Statement"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "09:45",
-   "c": "CAD",
-   "n": "Overnight Rate"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "10:30",
-   "c": "CAD",
-   "n": "BOC Press Conference"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "14:00",
-   "c": "USD",
-   "n": "Federal Funds Rate"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "14:00",
-   "c": "USD",
-   "n": "FOMC Economic Projections"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "14:00",
-   "c": "USD",
-   "n": "FOMC Statement"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "14:30",
-   "c": "USD",
-   "n": "FOMC Press Conference"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "03:30",
-   "c": "CHF",
-   "n": "SNB Monetary Policy Assessment"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "03:30",
-   "c": "CHF",
-   "n": "SNB Policy Rate"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "04:00",
-   "c": "CHF",
-   "n": "SNB Press Conference"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "08:30",
-   "c": "USD",
-   "n": "Core CPI m/m"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "08:30",
-   "c": "USD",
-   "n": "Core CPI y/y"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "08:30",
-   "c": "USD",
    "n": "CPI m/m"
   },
   {
-   "d": "2026-12-10",
+   "d": "2026-12-14",
+   "t": "08:30",
+   "c": "CAD",
+   "n": "Median CPI y/y"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "08:30",
+   "c": "CAD",
+   "n": "Trimmed CPI y/y"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "02:00",
+   "c": "GBP",
+   "n": "Unemployment Rate"
+  },
+  {
+   "d": "2026-12-15",
    "t": "08:30",
    "c": "USD",
+   "n": "Core PPI m/m"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "08:30",
+   "c": "USD",
+   "n": "PPI m/m"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "02:00",
+   "c": "GBP",
    "n": "CPI y/y"
   },
   {
-   "d": "2026-12-11",
-   "t": "02:00",
+   "d": "2026-12-16",
+   "t": "08:30",
+   "c": "USD",
+   "n": "Core Retail Sales m/m"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "08:30",
+   "c": "USD",
+   "n": "Retail Sales m/m"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "16:45",
+   "c": "NZD",
+   "n": "GDP q/q"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "19:30",
+   "c": "AUD",
+   "n": "Employment Change"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "19:30",
+   "c": "AUD",
+   "n": "Unemployment Rate"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "07:00",
    "c": "GBP",
-   "n": "GDP m/m"
+   "n": "Monetary Policy Summary"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "07:00",
+   "c": "GBP",
+   "n": "MPC Official Bank Rate Votes"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "07:00",
+   "c": "GBP",
+   "n": "Official Bank Rate"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "08:15",
+   "c": "EUR",
+   "n": "Main Refinancing Rate"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "08:15",
+   "c": "EUR",
+   "n": "Monetary Policy Statement"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "08:45",
+   "c": "EUR",
+   "n": "ECB Press Conference"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "22:30",
+   "c": "JPY",
+   "n": "BOJ Policy Rate"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "22:30",
+   "c": "JPY",
+   "n": "Monetary Policy Statement"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "01:30",
+   "c": "JPY",
+   "n": "BOJ Press Conference"
   }
  ]
 }
