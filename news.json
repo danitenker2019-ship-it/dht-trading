@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:59:26.455Z",
+ "updated": "2026-12-18T07:54:51.125Z",
  "source": "Forex Factory",
  "events": [
   {
@@ -112,13 +112,13 @@
   },
   {
    "d": "2026-12-17",
-   "t": "22:30",
+   "t": "21:53",
    "c": "JPY",
    "n": "BOJ Policy Rate"
   },
   {
    "d": "2026-12-17",
-   "t": "22:30",
+   "t": "21:53",
    "c": "JPY",
    "n": "Monetary Policy Statement"
   },
